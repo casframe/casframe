@@ -28,7 +28,7 @@ Roadmap Maintenance: Continuous logic debugging to maintain equilibrium (1,720) 
 ※ Billing Cycle: Monthly (Net 30)
 
 ## Contact
-- Email: core@casframe.ai
+- Email: core@casfra.me
 - LinkedIn: [View Profile](https://www.linkedin.com/in/yuka-kasumi-73736a366/)
 - Address:
 〒450-0002
