@@ -7,7 +7,6 @@ We will define the logical structure (logic) of next-generation AI based on tech
 ## Company Profile
 Trade name: Casframe (Preparing for incorporation)
 Representative: Yuka Kasumi
-Headquarters: #401 Mori Build. No.2, 4-24-5 Meieki, Nakamura-ku, Nagoya-shi, Aichi, 450-0002, Japan
 Opening date: June 24, 2025
 
 Business Details
@@ -30,7 +29,3 @@ Roadmap Maintenance: Continuous logic debugging to maintain equilibrium (1,720) 
 ## Contact
 - Email: core@casfra.me
 - LinkedIn: [View Profile](https://www.linkedin.com/in/yuka-kasumi-73736a366/)
-- Address:
-〒450-0002
-愛知県名古屋市中村区名駅4丁目24-5 第2森ビル401
-GMO Office Support Nagoya
