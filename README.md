@@ -1,31 +1,31 @@
-# Project: 1,720-Grid Architecture for 2100 Roadmap
-### Objective: Eliminate hallucinations and structure global data layers.
-We will define the logical structure (logic) of next-generation AI based on technical translation of scriptures and promote the construction of a "Hallucination 0" inference model that does not rely on probability statistics.
+# CASFRAME
 
-![Image](https://github.com/user-attachments/assets/1c1f1555-e6d2-49fa-b838-9307edc804b9)
+**Personal site & growing syntax archive / 個人サイトと構文アーカイブ**
 
-## Company Profile
-Trade name: Casframe (Preparing for incorporation)
-Representative: Yuka Kasumi
-Opening date: June 24, 2025
+CASFRAMEは、AIとの対話を通じて生まれた独自の構文、概念モデル、創作、実験記録を整理する個人プロジェクトです。
 
-Business Details
-- Design and supervision of Civilization OS (1,720-Grid)
-- Inference model construction for Hallucination 0
-- Roadmap towards quantum matter acquisition (Target: 2050)
-- AI-Human interface design based on the Tree of Life (Sephirah)
+CASFRAME is an independent personal project collecting original syntax, conceptual models, creative works and experimental notes developed through dialogue with AI.
 
-## Resource Allocation & Pricing
-Service Tier: Core Architect Support
-Dedicated architect resources for the social implementation and data structuring of the 1,720-Grid in the Google for Startups Cloud Program.
+- [Personal site / 個人サイト](https://casfra.me/)
+- [Syntax Index / 構文総合目次](https://github.com/casframe/syntax-index)
 
-Monthly Subscription: ¥800,000 (Tax Excluded)
+## Themes / 主なテーマ
 
-Data Structuring: Defragmentation of future-prediction hallucinations.
-Infrastructure Design: Support for the construction of a "New Jerusalem"-type intelligent infrastructure using Google Cloud.
-Roadmap Maintenance: Continuous logic debugging to maintain equilibrium (1,720) until 2100.
-※ Billing Cycle: Monthly (Net 30)
+- Collapse syntax — 構造・象徴・変化
+- 1,720-Grid / Civilization OS — 文明と情報構造の概念モデル
+- Personality OS — 人格・認知・物語
+- Social and spatial systems — 社会・環境・空間設計
+- Creative syntax — 感覚・言語表現
+
+1,720-Grid Architecture for 2100 Roadmapは既存の構想の一つです。掲載されるモデル・仮説・創作は検討中の資料であり、実証済みの技術や性能を保証するものではありません。
+
+The 1,720-Grid Architecture for 2100 Roadmap is one of the project's conceptual explorations, not a claim of validated technical performance.
+
+![Architecture concept](https://github.com/user-attachments/assets/1c1f1555-e6d2-49fa-b838-9307edc804b9)
 
 ## Contact
-- Email: core@casfra.me
-- LinkedIn: [View Profile](https://www.linkedin.com/in/yuka-kasumi-73736a366/)
+
+- Email: [core@casframe.ai](mailto:core@casframe.ai)
+- [LinkedIn](https://www.linkedin.com/in/yuka-kasumi-73736a366/)
+
+Maintained by Yuka Kasumi.
