@@ -1,127 +1,67 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Casframe | 1,720-Grid Architecture for 2100 Roadmap</title>
-   <style>
-    :root { 
-        --primary: #4285f4; 
-        --text: #e0e0e0; 
-        --bg: #000033;   
-        --light-bg: #000055; 
-    }
-    body { 
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
-        line-height: 1.6; 
-        max-width: 900px; 
-        margin: 0 auto; 
-        padding: 40px 20px; 
-        color: var(--text); 
-        background: var(--bg); 
-    }
-    h1, h2 { 
-        border-bottom: 2px solid #333366; 
-        padding-bottom: 10px; 
-        margin-top: 40px; 
-        color: #ffffff; 
-    }
-    .hero { 
-        background: var(--light-bg); 
-        padding: 30px; 
-        border-left: 6px solid var(--primary); 
-        margin: 20px 0; 
-        border-radius: 4px; 
-    }
-    .hero strong { color: #66a3ff; font-size: 1.2em; }
-    .card { 
-        background: #000044; 
-        padding: 20px; 
-        border: 1px solid #333366; 
-        border-radius: 8px; 
-        box-shadow: 0 2px 4px rgba(0,0,0,0.3); 
-    }
-    .pricing { 
-        background: #1a1a40; 
-        border: 1px solid #4285f4; 
-        padding: 20px; 
-        border-radius: 8px; 
-        margin: 20px 0; 
-    }
-    img { 
-        max-width: 100%; 
-        height: auto; 
-        border-radius: 8px; 
-        margin: 30px 0; 
-        box-shadow: 0 4px 12px rgba(0,0,0,0.5); 
-    }
-    a { color: #66a3ff; text-decoration: none; font-weight: 500; }
-    a:hover { text-decoration: underline; }
-    ul { padding-left: 20px; }
-    .footer { 
-        margin-top: 60px; 
-        padding-top: 20px; 
-        border-top: 1px solid #333366; 
-        font-size: 0.9em; 
-        color: #888; 
-    }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CASFRAME — 個人サイト。AIとの対話から生まれた構文・概念モデル・創作・実験記録。">
+  <title>CASFRAME | Personal Site &amp; Syntax Archive</title>
+  <style>
+    :root{color-scheme:dark;--bg:#000033;--panel:#101039;--line:#333366;--text:#e0e0e8;--muted:#b0b4ca;--link:#85b5ff;--white:#fff}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.75}
+    .wrap{max-width:900px;margin:auto;padding:0 24px}a{color:var(--link);text-underline-offset:3px}a:hover{text-decoration:none}a:focus-visible{outline:2px solid var(--link);outline-offset:4px}
+    header{border-bottom:1px solid var(--line)}nav{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:76px;flex-wrap:wrap;padding-block:12px}nav a{text-decoration:none}nav .brand{font-size:1.15rem;font-weight:750;letter-spacing:.1em;color:var(--white)}
+    .navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:.9rem}main{padding:56px 0 42px}h1,h2,h3{color:var(--white);line-height:1.3}h1{font-size:clamp(2.7rem,9vw,5.1rem);letter-spacing:.03em;margin:0 0 12px}h2{font-size:1.55rem;margin:0 0 22px}h3{font-size:1.03rem;margin:0 0 8px}
+    .subtitle{color:var(--link);font-size:1.1rem;margin:0 0 22px}.intro{max-width:680px;margin-bottom:26px}.en{color:var(--muted);font-size:.92rem}.button{display:inline-block;border:1px solid var(--link);background:var(--link);color:#000033;padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:700}
+    .section{margin-top:54px;border-top:1px solid var(--line);padding-top:30px;scroll-margin-top:20px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px}.card p{margin:0 0 12px;font-size:.93rem;color:var(--muted)}.card a{font-size:.93rem}.concept{margin-top:18px;padding:22px;border-left:3px solid var(--link);background:var(--panel)}.concept p{margin:0 0 12px}.concept p:last-child{margin:0}
+    figure{margin:24px 0 0}figure img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}.contact{list-style:none;padding:0;margin:0}.contact li{margin:6px 0;overflow-wrap:anywhere}footer{border-top:1px solid var(--line);color:var(--muted);font-size:.86rem;padding:22px 0 36px}
+    @media(max-width:580px){.wrap{padding-inline:20px}main{padding-top:38px}.grid{grid-template-columns:1fr}.navlinks{gap:14px}.section{margin-top:40px}}
+  </style>
 </head>
 <body>
-
-    <header>
-        <h1>Casframe</h1>
-        <p><strong>Project: 1,720-Grid Architecture for 2100 Roadmap</strong></p>
-    </header>
-
-    <section class="hero">
-        <strong>Objective: Eliminate hallucinations and structure global data layers.</strong>
-        <p>We will define the logical structure (logic) of next-generation AI based on technical translation of scriptures and promote the construction of a "Hallucination 0" inference model that does not rely on probability statistics.</p>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="./">CASFRAME</a>
+      <div class="navlinks"><a href="#projects">構文 / Syntax</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section aria-labelledby="site-title">
+      <h1 id="site-title">CASFRAME</h1>
+      <p class="subtitle" lang="en">Personal Site &amp; Growing Syntax Archive</p>
+      <div class="intro">
+        <p>AIとの対話から生まれた独自の構文、概念モデル、創作、実験記録を整理する個人プロジェクトです。</p>
+        <p class="en" lang="en">An independent personal project exploring original syntax, conceptual models, creative works and experimental notes.</p>
+      </div>
+      <a class="button" href="https://github.com/casframe/syntax-index">構文総合目次 / Syntax Index →</a>
     </section>
-
-    <img src="https://github.com/user-attachments/assets/1c1f1555-e6d2-49fa-b838-9307edc804b9" alt="Architecture Image">
-
-    <h2>Company Profile</h2>
-    <div class="card">
-        <p>
-            <strong>Trade name:</strong> Casframe (Preparing for incorporation)<br>
-            <strong>Representative:</strong> Yuka Kasumi<br>
-            <strong>Opening date:</strong> June 24, 2025
-        </p>
-        <h3>Business Details</h3>
-        <ul>
-            <li>Design and supervision of Civilization OS (1,720-Grid)</li>
-            <li>Inference model construction for Hallucination 0</li>
-            <li>Roadmap towards quantum matter acquisition (Target: 2050)</li>
-            <li>AI-Human interface design based on the Tree of Life (Sephirah)</li>
-        </ul>
-    </div>
-
-    <h2>Resource Allocation & Pricing</h2>
-    <div class="pricing">
-        <h3>Service Tier: Core Architect Support</h3>
-        <p>Dedicated architect resources for the social implementation and data structuring of the 1,720-Grid in the Google for Startups Cloud Program.</p>
-        <p><strong>Monthly Subscription: ¥800,000 (Tax Excluded)</strong></p>
-        <ul>
-            <li><strong>Data Structuring:</strong> Defragmentation of future-prediction hallucinations.</li>
-            <li><strong>Infrastructure Design:</strong> Support for the construction of a "New Jerusalem"-type intelligent infrastructure using Google Cloud.</li>
-            <li><strong>Roadmap Maintenance:</strong> Continuous logic debugging to maintain equilibrium (1,720) until 2100.</li>
-        </ul>
-        <small>※ Billing Cycle: Monthly (Net 30)</small>
-    </div>
-
-    <h2>Contact</h2>
-    <p>
-        <strong>Email:</strong> <a href="mailto:core@casframe.ai">core@casframe.ai</a><br>
-        <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/yuka-kasumi-73736a366/" target="_blank">View Profile</a>
-    </p>
-
-    <footer class="footer">
-        <p>&copy; 2025 Casframe. All rights reserved. | <a href="https://github.com/casframe/casframe" target="_blank">GitHub Repository</a></p>
-    </footer>
-
-</body>
-</html>
-
+    <section class="section" id="projects">
+      <h2>構文とプロジェクト / Syntax &amp; Projects</h2>
+      <div class="grid">
+        <article class="card"><h3>Core Syntax</h3><p>Collapse構文と独自の構造モデル。</p><a href="https://github.com/casframe/collapseOS">collapseOS</a> · <a href="https://github.com/casframe/Qabalistic-structure">Qabalistic-structure</a></article>
+        <article class="card"><h3>Symbolic Systems</h3><p>神話・象徴体系・歴史の構文的読解。</p><a href="https://github.com/casframe/collapse-reader">collapse-reader</a> · <a href="https://github.com/casframe/Tarot-OS">Tarot-OS</a></article>
+        <article class="card"><h3>AI &amp; Personality</h3><p>人格OS、認知モデル、分岐する物語。</p><a href="https://github.com/casframe/rabbit-turkey-project">rabbit-turkey-project</a> · <a href="https://github.com/casframe/QAI-integration">QAI-integration</a></article>
+        <article class="card"><h3>Social &amp; Spatial Systems</h3><p>社会制度、環境、空間設計の構想。</p><a href="https://github.com/casframe/DAO">DAO</a> · <a href="https://github.com/casframe/NewJerusalem-device">NewJerusalem-device</a></article>
+        <article class="card"><h3>Creative Syntax</h3><p>感覚・味覚・言語表現の対応。</p><a href="https://github.com/casframe/SASTIR-core">SASTIR-core</a></article>
+        <article class="card"><h3>Experiments &amp; Logs</h3><p>構文の発展過程、実験、観測記録。</p><a href="https://github.com/casframe/collapse_log">collapse_log</a> · <a href="https://github.com/casframe/GPT-genz4meme-log">GPT-genz4meme-log</a></article>
+      </div>
+      <p><a href="https://github.com/casframe/syntax-index">すべての公開プロジェクト / All public projects</a></p>
+    </section>
+    <section class="section" id="about">
+      <h2>About CASFRAME</h2>
+      <p>原資料の構文・記号・独自用語を維持しながら、概念、創作、試作、観測記録を読み分けられるように整理しています。</p>
+      <div class="concept">
+        <h3>1,720-Grid Architecture for 2100 Roadmap</h3>
+        <p>文明と情報構造を扱う、既存の概念モデルの一つです。</p>
+        <p class="en" lang="en">A conceptual exploration of civilization and information structures.</p>
+      </div>
+      <figure><img src="https://github.com/user-attachments/assets/1c1f1555-e6d2-49fa-b838-9307edc804b9" alt="1,720-Grid architecture concept" loading="lazy"><figcaption>1,720-Grid — Archive illustration</figcaption></figure>
+      <p class="en">掲載資料には未完成の仮説やフィクションが含まれます。実証済みの技術・科学的成果を示すものではありません。</p>
+    </section>
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <ul class="contact"><li>Yuka Kasumi</li><li>Email: <a href="mailto:core@casframe.ai">core@casframe.ai</a></li><li><a href="https://www.linkedin.com/in/yuka-kasumi-73736a366/">LinkedIn</a> · <a href="https://github.com/casframe">GitHub</a></li></ul>
+    </section>
+  </main>
+  <footer><div class="wrap">&copy; 2025–2026 CASFRAME · <a href="https://github.com/casframe/casframe">Site repository</a></div></footer>
 </body>
 </html>
